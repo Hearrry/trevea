@@ -1,10 +1,10 @@
-import type React from 'react';
+import type { DetailedHTMLProps, HTMLAttributes } from 'react';
 
-declare global {
+declare module 'react' {
   namespace JSX {
     interface IntrinsicElements {
-      'model-viewer': React.DetailedHTMLProps<
-        React.HTMLAttributes<HTMLElement> & {
+      'model-viewer': DetailedHTMLProps<
+        HTMLAttributes<HTMLElement> & {
           src?: string;
           poster?: string;
           alt?: string;
@@ -25,7 +25,6 @@ declare global {
           'min-camera-orbit'?: string;
           'max-camera-orbit'?: string;
           'camera-orbit'?: string;
-          ref?: React.Ref<any>;
         },
         HTMLElement
       >;

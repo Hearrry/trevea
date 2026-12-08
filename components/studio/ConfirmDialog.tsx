@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState, type ReactElement } from 'react';
 
 export interface ConfirmOptions {
   title: string;
@@ -27,7 +27,7 @@ interface PendingConfirm extends ConfirmOptions {
  *   …
  *   return <>{confirmDialog} …</>;
  */
-export function useConfirm(): [JSX.Element | null, (opts: ConfirmOptions) => Promise<boolean>] {
+export function useConfirm(): [ReactElement | null, (opts: ConfirmOptions) => Promise<boolean>] {
   const [pending, setPending] = useState<PendingConfirm | null>(null);
   const confirmBtn = useRef<HTMLButtonElement>(null);
 

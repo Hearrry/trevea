@@ -22,7 +22,7 @@ Turn any online store's 2D product catalog into interactive, AR-ready 3D models 
    - **Dynamic Store Iframe (`/embed/store/[storeId]`):** Ready-made Shopify Liquid & WooCommerce PHP snippets that pass `external_id`, `handle`, and `sku`.
    - **Direct Product Iframe (`/embed/[id]`):** Copy-paste `<iframe>` and direct `.glb` URL for any individual product.
 
-## Going live on trevea.com
+## Going live on threvea.com
 
 See **[`DEPLOY.md`](./DEPLOY.md)** for step-by-step guides (VPS + PM2 + Nginx, cPanel/Hostinger Node.js apps, and Vercel).
 `npm run build:release` produces a self-contained server in `.next/standalone` (website + background worker).
