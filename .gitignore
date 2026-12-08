@@ -1,0 +1,15 @@
+node_modules
+/.next/
+/out/
+# Environment files can contain production credentials. Commit only templates.
+.env*
+!.env*.example
+**/.env*
+!**/.env*.example
+# Generated deployment bundles may include copied production environment files.
+/release/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.idea
+.vscode
