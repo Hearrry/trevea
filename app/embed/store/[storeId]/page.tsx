@@ -14,8 +14,8 @@ export default async function StoreAutoEmbed({
   params,
   searchParams,
 }: {
-  params: Promise<{ storeId: string }> | { storeId: string };
-  searchParams: Promise<SearchParamsRecord> | SearchParamsRecord;
+  params: Promise<{ storeId: string }>;
+  searchParams: Promise<SearchParamsRecord>;
 }) {
   const { storeId } = await params;
   const sp = await searchParams;

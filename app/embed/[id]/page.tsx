@@ -9,8 +9,8 @@ export default async function Embed({
   params,
   searchParams,
 }: {
-  params: Promise<{ id: string }> | { id: string };
-  searchParams?: Promise<SearchParamsRecord> | SearchParamsRecord;
+  params: Promise<{ id: string }>;
+  searchParams?: Promise<SearchParamsRecord>;
 }) {
   const { id } = await params;
   const sp = searchParams ? await searchParams : {};

@@ -4,7 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin';
 import { sanitizeStoreRow } from '@/lib/store-sync';
 
 type RouteContext = {
-  params: Promise<{ id: string }> | { id: string };
+  params: Promise<{ id: string }>;
 };
 
 export async function PATCH(req: NextRequest, context: RouteContext) {

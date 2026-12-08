@@ -7,7 +7,7 @@ import {
 } from '@/lib/storefront-packages';
 
 type RouteContext = {
-  params: Promise<{ id: string }> | { id: string };
+  params: Promise<{ id: string }>;
 };
 
 export async function GET(req: NextRequest, context: RouteContext) {

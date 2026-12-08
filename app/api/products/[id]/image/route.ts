@@ -10,7 +10,7 @@ export const dynamic = 'force-dynamic';
 const NO_STORE_HEADERS = { 'Cache-Control': 'no-store, max-age=0' };
 const MAX_BYTES = 15 * 1024 * 1024;
 
-type RouteContext = { params: Promise<{ id: string }> | { id: string } };
+type RouteContext = { params: Promise<{ id: string }> };
 
 function fail(message: string, status = 400) {
   return NextResponse.json({ error: message }, { status, headers: NO_STORE_HEADERS });

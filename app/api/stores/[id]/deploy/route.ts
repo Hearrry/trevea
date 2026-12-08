@@ -8,7 +8,7 @@ import { sanitizeStoreRow } from '@/lib/store-sync';
 import type { StoreCredentials, StoreEmbedConfig } from '@/lib/types';
 
 type RouteContext = {
-  params: Promise<{ id: string }> | { id: string };
+  params: Promise<{ id: string }>;
 };
 
 function resolveAppOrigin(req: NextRequest): string {

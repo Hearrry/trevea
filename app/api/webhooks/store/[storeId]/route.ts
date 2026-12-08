@@ -4,7 +4,7 @@ import { maybeProcessPendingTasks } from '@/lib/worker';
 import { DEFAULT_OPTIONS } from '@/lib/types';
 
 type RouteContext = {
-  params: Promise<{ storeId: string }> | { storeId: string };
+  params: Promise<{ storeId: string }>;
 };
 
 /**

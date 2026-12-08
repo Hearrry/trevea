@@ -13,7 +13,7 @@ import {
 } from '@/lib/types';
 
 type RouteContext = {
-  params: Promise<{ id: string }> | { id: string };
+  params: Promise<{ id: string }>;
 };
 
 export async function POST(req: NextRequest, context: RouteContext) {
